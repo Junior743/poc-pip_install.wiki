@@ -1,11 +1,3 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8" />
-        <title>Documentação em html</title>
-    </head>
-
-    <body>
         <style>
             p {
                 padding-left: 15px;
@@ -57,7 +49,6 @@
             }
         </style>
 
-        <article>
             <p>
                 <h1>Sumário</h1>
                 <ul>
@@ -685,8 +676,3 @@ seguinte comando no terminal (cmd no Windows): “python instalador.py -h”.</p
                 </h4>
 
             </p>
-
-        </article>
-
-    </body>
-</html>
