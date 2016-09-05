@@ -1,60 +1,6 @@
-<html>
-<head>
-<style>
-p {
-padding-left: 15px;
-padding-right: 15px;
-}
-
-h1, h2, h3, h4, h5, h6 { color: #111; font-family: Verdana, Geneva, Tahoma, sans-serif; }
-h4, h5, h6 { font-weight: normal;}
-h1 {
-width: 100%;
-height: 30px;
-background-color: royalblue;
-color: white;
-text-align: center;
-padding-top: 5px;
-}
-h3 {
-color: royalblue;
-font-size: 16pt;
-}
-
-table {
-width: 100%;
-padding: 5px;
-}
-table, table tr td {
-padding: 10px;
-border: solid 1px #999;
-}
-table thead td {
-padding: 0;
-margin: 0;
-}
-table thead {
-padding: 0;
-margin: 0;
-}
-table thead td {
-background-color: royalblue;
-}
-table thead td h4 {
-color: white;
-text-align: center;
-}
-
-ul li {
-font-size: 12pt;
-list-style-type: decimal-leading-zero;
-}
-</style>
-</head>
-<body>
 <article>
 <p>
-<h1>Sumário</h1>
+<h1 style='color: black;'>Sumário</h1>
 <ul>
 <li><a href="#"></a></li>
 </ul>
@@ -682,5 +628,3 @@ versão de determinado pacote dentro do ambiente.</p>
 </p>
 
 </article>
-</body>
-</html>
