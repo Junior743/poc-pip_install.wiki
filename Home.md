@@ -1,3 +1,5 @@
+<html>
+<head>
 <style>
 p {
 padding-left: 15px;
@@ -48,7 +50,8 @@ font-size: 12pt;
 list-style-type: decimal-leading-zero;
 }
 </style>
-
+</head>
+<body>
 <article>
 <p>
 <h1>Sumário</h1>
@@ -679,3 +682,5 @@ versão de determinado pacote dentro do ambiente.</p>
 </p>
 
 </article>
+</body>
+</html>
